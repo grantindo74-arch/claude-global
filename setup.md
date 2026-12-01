@@ -104,7 +104,8 @@ network setting; on Windows, hooks run through Git Bash.
 ### 5. claude.ai chat
 CLAUDE.md files don't apply in claude.ai chat.
 - [x] Claude writes a short version: `claude-ai-preferences.md` in this repo
-- [ ] Grant pastes it into claude.ai Settings, under personal preferences.
+- [x] Grant pastes it into claude.ai Settings, under personal preferences.
+      (Done 2026-12-01.)
       When GLOBAL.md changes, update that file too and paste it again
       (this is the one environment that doesn't update itself).
 
@@ -143,5 +144,7 @@ within about an hour.
   after Grant confirmed there. Tested with /clear: passed.
 - 2026-12-01: step 4 done. The hook is in virtual-workbench and the cloud
   test passed. Other repos get the hook over time.
-- 2026-12-01: step 5 text written (`claude-ai-preferences.md`). Waiting
-  for Grant to paste it into claude.ai.
+- 2026-12-01: step 5 done. `claude-ai-preferences.md` is pasted into claude.ai.
+- **All five steps complete (2026-12-01).** Ongoing: copy `cloud-hook/` into
+  other project repos as they're worked on. When GLOBAL.md changes, update
+  and re-paste `claude-ai-preferences.md`.
