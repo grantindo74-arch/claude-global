@@ -88,7 +88,8 @@ output is handed to Claude as extra instructions.
       Done in `grantindo74-arch/virtual-workbench` (commit 1298a2b). Tested on
       the laptop: silent normally, and prints GLOBAL.md when
       `CLAUDE_CODE_REMOTE=true` is set by hand.
-- [ ] Start a cloud session on that repo and ask the same test question
+- [x] Start a cloud session on that repo and ask the same test question.
+      Passed 2026-12-01.
 - [ ] If it works, add the hook to other project repos over time. Copy
       the two files in `cloud-hook/.claude/` of this repo into the project's
       own `.claude/` folder. If the project already has a
@@ -138,5 +139,6 @@ within about an hour.
 - 2026-12-01: step 2 (laptop) done and tested.
 - 2026-12-01: step 3 (droplet) set up by the droplet's own Claude session
   after Grant confirmed there. Tested with /clear: passed.
-- 2026-12-01: step 4 hook added to virtual-workbench. Cloud test session
-  still to run. Step 5 is waiting for Grant's go-ahead.
+- 2026-12-01: step 4 done. The hook is in virtual-workbench and the cloud
+  test passed. Other repos get the hook over time. Step 5 is waiting for
+  Grant's go-ahead.
