@@ -53,8 +53,9 @@ Session starts
 - [x] Windows Task Scheduler task "claude-global pull": every hour, runs
       `git -C C:\Users\grant\claude-global pull --ff-only` hidden (through
       `conhost.exe --headless`, so no window flashes). First run succeeded.
-- [ ] Test: open a new session in any folder and ask "what are my
+- [x] Test: open a new session in any folder and ask "what are my
       always-ask-first rules?" It should answer from GLOBAL.md.
+      (Passed 2026-12-01.)
 
 ### 3. Droplet (live server, so it needs Grant's go-ahead)
 Claude on the droplet runs as user `claude` (no sudo). These steps change
