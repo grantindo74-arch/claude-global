@@ -71,21 +71,34 @@ itself through Remote Control. No sudo password is needed.
       `git -C /home/claude/claude-global pull --ff-only --quiet`. Manual
       pull succeeded; the cron service is active.
 - [x] Record it in `virtual-workbench/docs/setup-log.md`
-- [ ] Test the same way as the laptop: open a NEW droplet session (the
-      Remote Control session that was already running won't see it)
+- [x] Test the same way as the laptop: open a NEW droplet session (the
+      Remote Control session that was already running won't see it).
+      Passed after `/clear`, 2026-12-01.
 
 ### 4. Cloud sessions (test first)
 Cloud sessions start on a fresh computer with only the project's repo, so
 there's no personal note to point from. Instead, a project repo can carry
 a startup hook: a small command that runs when a session starts. Its
 output is handed to Claude as extra instructions.
-- [ ] In one test project, add to `.claude/settings.json` a SessionStart hook
+- [x] In one test project, add to `.claude/settings.json` a SessionStart hook
       that downloads
       `https://raw.githubusercontent.com/grantindo74-arch/claude-global/main/GLOBAL.md`
       only when running in the cloud (check the `CLAUDE_CODE_REMOTE`
-      variable), so laptop sessions don't read it twice
+      variable), so laptop sessions don't read it twice.
+      Done in `grantindo74-arch/virtual-workbench` (commit 1298a2b). Tested on
+      the laptop: silent normally, and prints GLOBAL.md when
+      `CLAUDE_CODE_REMOTE=true` is set by hand.
 - [ ] Start a cloud session on that repo and ask the same test question
-- [ ] If it works, add the hook to other project repos over time
+- [ ] If it works, add the hook to other project repos over time. Copy
+      the two files in `cloud-hook/.claude/` of this repo into the project's
+      own `.claude/` folder. If the project already has a
+      `.claude/settings.json`, merge the `hooks` block into it.
+
+Facts checked in the Claude Code docs (2026-12-01): a SessionStart hook's
+output is added to Claude's instructions; `CLAUDE_CODE_REMOTE` is "true"
+only in cloud sessions; project hooks run in both local and cloud sessions
+(hence the check); raw.githubusercontent.com is allowed by the default cloud
+network setting; on Windows, hooks run through Git Bash.
 
 ### 5. claude.ai chat
 CLAUDE.md files don't apply in claude.ai chat.
@@ -124,5 +137,6 @@ within about an hour.
 - 2026-12-01: plan written; GLOBAL.md agreed.
 - 2026-12-01: step 2 (laptop) done and tested.
 - 2026-12-01: step 3 (droplet) set up by the droplet's own Claude session
-  after Grant confirmed there. The test with a new session is still open.
-  Steps 4-5 are waiting for Grant's go-ahead.
+  after Grant confirmed there. Tested with /clear: passed.
+- 2026-12-01: step 4 hook added to virtual-workbench. Cloud test session
+  still to run. Step 5 is waiting for Grant's go-ahead.
