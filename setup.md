@@ -61,16 +61,18 @@ Session starts
 Claude on the droplet runs as user `claude` (no sudo). These steps change
 only that user's own files, so the droplet's Claude session can do them
 itself through Remote Control. No sudo password is needed.
-- [ ] Read the current `/home/claude/.claude/CLAUDE.md` first and keep a
-      backup copy next to it
-- [ ] Clone this repo to `/home/claude/claude-global`
-- [ ] Put the pointer line `@/home/claude/claude-global/GLOBAL.md` at the
-      top of the personal note. Keep the droplet's existing notes under a
-      "This droplet" heading.
-- [ ] The `claude` user's own crontab (the Linux scheduler): hourly
-      `git -C /home/claude/claude-global pull --ff-only`
-- [ ] Record it in `virtual-workbench/docs/setup-log.md`
-- [ ] Test the same way as the laptop
+- [x] Read the current `/home/claude/.claude/CLAUDE.md` first and keep a
+      backup copy next to it. (There wasn't one, so there was nothing to back up.)
+- [x] Clone this repo to `/home/claude/claude-global`
+- [x] Put the pointer line `@/home/claude/claude-global/GLOBAL.md` at the
+      top of the personal note, followed by a "This droplet" heading for
+      machine-only notes.
+- [x] The `claude` user's own crontab (the Linux scheduler): hourly at :17,
+      `git -C /home/claude/claude-global pull --ff-only --quiet`. Manual
+      pull succeeded; the cron service is active.
+- [x] Record it in `virtual-workbench/docs/setup-log.md`
+- [ ] Test the same way as the laptop: open a NEW droplet session (the
+      Remote Control session that was already running won't see it)
 
 ### 4. Cloud sessions (test first)
 Cloud sessions start on a fresh computer with only the project's repo, so
@@ -120,5 +122,7 @@ within about an hour.
 ## Status
 
 - 2026-12-01: plan written; GLOBAL.md agreed.
-- 2026-12-01: step 2 (laptop) set up. The test with a new session is still
-  open. Steps 3-5 are waiting for Grant's go-ahead.
+- 2026-12-01: step 2 (laptop) done and tested.
+- 2026-12-01: step 3 (droplet) set up by the droplet's own Claude session
+  after Grant confirmed there. The test with a new session is still open.
+  Steps 4-5 are waiting for Grant's go-ahead.
