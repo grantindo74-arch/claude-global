@@ -43,15 +43,16 @@ Session starts
 - [x] `README.md`: kept as Grant wrote it
 
 ### 2. Laptop
-- [ ] Copy of this repo at `C:\Users\grant\claude-global` (already cloned
-      while writing this plan)
-- [ ] Back up the current personal note to
+- [x] Copy of this repo at `C:\Users\grant\claude-global`
+- [x] Back up the current personal note to
       `C:\Users\grant\.claude\CLAUDE.md.bak-2026-12-01`
-- [ ] Rewrite `C:\Users\grant\.claude\CLAUDE.md` as:
+- [x] Rewrite `C:\Users\grant\.claude\CLAUDE.md` as:
       the pointer line `@C:/Users/grant/claude-global/GLOBAL.md`, then a
-      "This laptop" section holding today's droplet SSH notes, unchanged
-- [ ] Windows Task Scheduler task "claude-global pull": every hour, runs
-      `git -C C:\Users\grant\claude-global pull --ff-only`
+      "This laptop" section holding today's droplet SSH notes, unchanged,
+      plus one line each for the other SSH shortcuts on the laptop
+- [x] Windows Task Scheduler task "claude-global pull": every hour, runs
+      `git -C C:\Users\grant\claude-global pull --ff-only` hidden (through
+      `conhost.exe --headless`, so no window flashes). First run succeeded.
 - [ ] Test: open a new session in any folder and ask "what are my
       always-ask-first rules?" It should answer from GLOBAL.md.
 
@@ -117,5 +118,6 @@ within about an hour.
 
 ## Status
 
-- 2026-12-01: plan written; GLOBAL.md agreed. Waiting for Grant's go-ahead
-  on steps 2-5.
+- 2026-12-01: plan written; GLOBAL.md agreed.
+- 2026-12-01: step 2 (laptop) set up. The test with a new session is still
+  open. Steps 3-5 are waiting for Grant's go-ahead.
