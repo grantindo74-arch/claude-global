@@ -148,3 +148,10 @@ within about an hour.
 - **All five steps complete (2026-12-01).** Ongoing: copy `cloud-hook/` into
   other project repos as they're worked on. When GLOBAL.md changes, update
   and re-paste `claude-ai-preferences.md`.
+- 2026-12-02: GLOBAL.md v2. Added: ask when unclear, finish approved work,
+  record decisions in files, test and pass score written before testing,
+  end-of-session status update, high effort for design, a "Think it
+  through" section (first principles, check sources, try to prove the
+  answer wrong), and the repo vs Drive split. Ideas came from a friend's
+  multi-AI setup. claude-ai-preferences.md updated to match; it needs
+  re-pasting into claude.ai.
